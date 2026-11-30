@@ -25,7 +25,17 @@ Python 3.8 or later, Jupyter, and: `pandas`, `numpy`, `matplotlib`, `seaborn`, `
 
 ## Run it
 
-Open `video-games-sales.ipynb` and run the cells in order. The scraping cells need an internet connection, and a website that changed since the project was made can break them. `steam.csv` has the scraped result.
+Open `video-games-sales.ipynb` from this folder and run the cells in order. It reads `vgsales.csv` and `steam.csv` from the repository folder and scrapes the SteamSpy front page live, so it needs an internet connection. The notebook writes a `merged_dataset.csv` file when it runs.
+
+## Tested
+
+Ran `video-games-sales.ipynb` from top to bottom with Python 3.10, pandas, BeautifulSoup and the other listed libraries: it finishes with no errors, and the saved outputs in the notebook come from that run. The scrape depends on the SteamSpy page layout, so a site change can break the scraping cells later; `steam.csv` is the saved result.
+
+`video game sales (1).ipynb` is an earlier version. It needs a `video-games.csv` file that is not in this repository, so it cannot run as is.
+
+## Fixed
+
+The notebook loaded `vgsales.csv` from a Windows path on the author's computer (`C:\Users\Ahmed\Documents\vgsales.csv`), which failed everywhere else. It now loads the file from the repository folder.
 
 ## Author
 
