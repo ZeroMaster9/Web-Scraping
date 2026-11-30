@@ -40,3 +40,7 @@ The notebook loaded `vgsales.csv` from a Windows path on the author's computer (
 ## Author
 
 ZeroMaster9
+
+## License
+
+MIT. See `LICENSE`.
