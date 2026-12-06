@@ -33,13 +33,9 @@ Open `video-games-sales.ipynb` from this folder and run the cells in order. It r
 
 `video game sales (1).ipynb` is an earlier version. It needs a `video-games.csv` file that is not in this repository.
 
-## What changed
+## Notes on the code
 
-The notebook loaded `vgsales.csv` from a Windows path on the author's computer (`C:\Users\Ahmed\Documents\vgsales.csv`), which failed everywhere else. It now loads the file from the repository folder.
-
-## Author
-
-ZeroMaster9
+The notebook loaded `vgsales.csv` from a Windows path on one computer, which failed everywhere else. It now loads the file from the repository folder.
 
 ## License
 
